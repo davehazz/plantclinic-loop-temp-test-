@@ -1,0 +1,6 @@
+test,majority,untrained,n,acc,tau,temperature,answered_share,acc_when_answered,wrong_answers,clean,blur,dark,glare,centre_crop_60,low_res
+baselines_public_test,0.2007,0.1237,598.0,,,,,,,,,,,,
+public_test,,,598.0,0.7709,,,,,,,,,,,
+public_test_with_unsure,,,598.0,,0.8,1.06,0.737,0.902,43.0,,,,,,
+public_test_top3,,,,0.9465,,,,,,,,,,,
+robustness_public_test,,,,,,,,,,0.771,0.597,0.744,0.716,0.784,0.6

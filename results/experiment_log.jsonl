@@ -1,0 +1,6 @@
+{"time": "2026-12-31 07:05:28", "name": "baselines_public_test", "seed": 42, "majority": 0.2007, "untrained": 0.1237, "n": 598}
+{"time": "2026-12-31 07:13:14", "name": "finetune_public", "seed": 42, "stage1_val": 0.7487520575523376, "stage2_val": 0.8469218015670776, "lr": [0.001, 0.0001], "epochs": [5, 10], "model": "mobilenet_v3_small IMAGENET1K_V1", "n_train": 3040}
+{"time": "2026-12-31 07:22:55", "name": "public_test", "seed": 42, "acc": 0.7709, "n": 598}
+{"time": "2026-12-31 07:27:42", "name": "public_test_with_unsure", "seed": 42, "tau": 0.8, "temperature": 1.06, "answered_share": 0.737, "acc_when_answered": 0.902, "wrong_answers": 43, "n": 598}
+{"time": "2026-12-31 07:31:50", "name": "public_test_top3", "seed": 42, "acc": 0.9465}
+{"time": "2026-12-31 07:38:18", "name": "robustness_public_test", "seed": 42, "clean": 0.771, "blur": 0.597, "dark": 0.744, "glare": 0.716, "centre_crop_60": 0.784, "low_res": 0.6}

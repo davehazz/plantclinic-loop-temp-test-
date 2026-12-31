@@ -1,0 +1,48 @@
+{
+  "classes": [
+    "bemisia_argentifolii",
+    "helicoverpa_armigera",
+    "myzus_persicae",
+    "spodoptera_exigua",
+    "spodoptera_litura",
+    "tetranychus_urticae",
+    "thrips_palmi",
+    "zeugodacus_cucurbitae"
+  ],
+  "dropped_folders": [],
+  "images_total": 4239,
+  "groups": 1129,
+  "conflicting_groups_dropped": 2,
+  "split_counts": {
+    "train": {
+      "bemisia_argentifolii": 304,
+      "helicoverpa_armigera": 542,
+      "myzus_persicae": 638,
+      "spodoptera_exigua": 377,
+      "spodoptera_litura": 476,
+      "tetranychus_urticae": 365,
+      "thrips_palmi": 138,
+      "zeugodacus_cucurbitae": 200
+    },
+    "val": {
+      "bemisia_argentifolii": 43,
+      "helicoverpa_armigera": 114,
+      "myzus_persicae": 140,
+      "spodoptera_exigua": 65,
+      "spodoptera_litura": 98,
+      "tetranychus_urticae": 71,
+      "thrips_palmi": 15,
+      "zeugodacus_cucurbitae": 55
+    },
+    "test": {
+      "bemisia_argentifolii": 67,
+      "helicoverpa_armigera": 100,
+      "myzus_persicae": 120,
+      "spodoptera_exigua": 83,
+      "spodoptera_litura": 98,
+      "tetranychus_urticae": 76,
+      "thrips_palmi": 15,
+      "zeugodacus_cucurbitae": 39
+    }
+  }
+}
